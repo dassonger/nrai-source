@@ -1,12 +1,12 @@
 # NRAI
 
-NRAI — программа для macOS, которая распознаёт рукописные цифры и многозначные числа на изображениях. Она работает в Терминале, использует встроенные шаблоны и позволяет добавлять собственные размеченные образцы. Если цифры сливаются, программа может попросить проверить результат.
+NRAI is a command-line tool for macOS that recognizes handwritten digits and multi-digit numbers in images. It comes with built-in digit templates, and you can add your own labeled examples. When digits touch, NRAI may ask you to check its prediction.
 
-## Быстрый старт
+## Quick start
 
-Понадобятся macOS и Python 3.10 или новее. Скрипт использует стандартную библиотеку Python и системные средства macOS для обработки изображений.
+You'll need macOS and Python 3.10 or later. NRAI uses the Python standard library and built-in macOS tools to process images.
 
-Скачайте [архив с исходным кодом](./nrai-source.zip). Откройте Терминал в папке с архивом и выполните команды ниже.
+Download the [source archive](./nrai-source.zip). Open Terminal in the folder where you saved it and run these commands.
 
 ```sh
 unzip nrai-source.zip
@@ -14,12 +14,12 @@ cd nrai-source
 mkdir -p numbers
 ```
 
-Положите изображение с рукописным числом в папку `numbers/` и запустите распознавание из папки `nrai-source`.
+Place an image of a handwritten number in the `numbers/` folder. From the `nrai-source` folder, run the recognition tool.
 
 ```sh
 sh Start.command
 ```
 
-При запросе проверки нажмите Enter, чтобы подтвердить число, или введите правильное значение. Результаты сохраняются в `predictions.jsonl`, а журнал обработки — в `project_1.log`. Программа повторяет обработку, пока вы не нажмёте Ctrl+C.
+If NRAI asks you to review a prediction, press Enter to accept it or type the correct number and press Enter. NRAI saves predictions to `predictions.jsonl` and logs processing steps to `project_1.log`. It keeps processing the images until you press Ctrl+C.
 
-В архиве также есть инструкция по обучению на своих изображениях на русском, английском, китайском и арабском языках.
+The archive also includes instructions in English, Russian, Chinese, and Arabic for training NRAI on your own images.
